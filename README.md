@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Jhunnel 👋
 
-<!--
-**lionheart2013/lionheart2013** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Senior Full-Stack & Cloud Solutions Architect
+15+ years of experience building enterprise web applications, cloud infrastructure, and distributed systems.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💡 About My Work
+- 🚀 **Enterprise Focus:** The vast majority of my daily engineering output lives in client-held private organizations under NDA.
+- 🏗️ **Public Showcase:** This profile hosts architectural blueprints, production-ready reference implementations, and technical proof-of-concepts showcasing my modern tech stack.
+- 🛠️ **Core Technologies:** TypeScript, Node.js, Express, Java / Dropwizard, AWS (ECS/Fargate, Lambda, AppSync, CDK/Terraform), React, Next.js, and PostgreSQL.
+
+---
+
+### 📬 Connect with Me
+- **LinkedIn:** [linkedin.com/in/your-profile](https://linkedin.com)
