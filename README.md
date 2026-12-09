@@ -13,4 +13,4 @@
 ---
 
 ### 📬 Connect with Me
-- **LinkedIn:** [linkedin.com/in/your-profile](https://linkedin.com)
+- **LinkedIn:** [https://linkedin.com](https://www.linkedin.com/in/jhunnel-p-5a047b230/)
