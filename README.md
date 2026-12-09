@@ -13,4 +13,5 @@
 ---
 
 ### 📬 Connect with Me
-- **LinkedIn:** [https://linkedin.com](https://www.linkedin.com/in/jhunnel-p-5a047b230/)
+- **LinkedIn:** [Jhunnel](https://www.linkedin.com/in/jhunnel-p-5a047b230/)
+- **Consulting:** [Wiz-Key Technology](https://wiz-key.com)
